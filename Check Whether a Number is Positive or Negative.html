@@ -1,0 +1,32 @@
+<html>
+<body>
+<script>
+try
+{
+    var num = Number(prompt("Enter a number:"));
+
+    if (isNaN(num))
+    {
+        throw "Please enter a valid number";
+    }
+
+    if (num > 0)
+    {
+        document.write("Positive Number");
+    }
+    else if (num < 0)
+    {
+        document.write("Negative Number");
+    }
+    else
+    {
+        document.write("Zero");
+    }
+}
+catch(error)
+{
+    document.write("Error: " + error);
+}
+</script>
+</body>
+</html>
